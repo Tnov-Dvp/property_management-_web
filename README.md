@@ -6,5 +6,3 @@
 ![Image 3](img/img-3.png)
 
 ![Image 3](img/img-4.png)
-
-![Image 3](img/img-5.png)
